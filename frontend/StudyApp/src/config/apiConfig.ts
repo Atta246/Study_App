@@ -2,7 +2,7 @@ import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // Default IP address for your local development server
-const DEFAULT_IP = '192.168.1.15'; // Your computer's WiFi IP address
+const DEFAULT_IP = '192.168.1.20'; // Your computer's WiFi IP address
 const IP_STORAGE_KEY = 'app_server_ip';
 
 // Helper to get the server IP - will check storage first, then use default
